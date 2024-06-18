@@ -1,4 +1,4 @@
-Welcome to the VariousTypes wiki!
+Various Types is a multi-platform mod allowing for configurable gameplay changes for each player on a given server, allowing them to match roleplaying with mechanical changes.
 
 # Why not Origins?
 
