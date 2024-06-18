@@ -1,4 +1,4 @@
-The character sheet is the full dataset that describes a character. It displays their creature types, species, applied templates, and a full description of all of their abilities.
+The character sheet is the full dataset that describes a character. It displays their [creature types](https://github.com/Lyinginbedmon/VariousTypes/wiki/Creature-Types), [species](https://github.com/Lyinginbedmon/VariousTypes/wiki/Species), applied [templates](https://github.com/Lyinginbedmon/VariousTypes/wiki/Templates), and a full description of all of their abilities.
 
 A character's creature types and abilities are determined as the aggregate of the following sequence.
 * First, all creature types are applied from their species and the abilities resulting from them are collected together.
