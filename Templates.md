@@ -1,6 +1,6 @@
 Templates are modifications to a character applied on top of their species. These can reflect special properties of their birth, such as a regional variation on their species like being tree-dwellers or seafarers, or from events in their lifetime such as becoming a zombie.
 
-These modifications frequently include changes to the character's creature types and the addition or removal of different abilities. Templates are applied in chronological order, so one template may become invalid based on the consequences of a template applied earlier.
+These modifications frequently include changes to the character's [creature types](https://github.com/Lyinginbedmon/VariousTypes/wiki/Creature-Types) and the addition or removal of different abilities. Templates are applied in chronological order, so one template may become invalid based on the consequences of a template applied earlier.
 
 Templates can be selected during character creation, depending on server config. Characters may only receive each template once and under most circumstances can only lose a template via commands.
 
