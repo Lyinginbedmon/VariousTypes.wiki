@@ -1,0 +1,1 @@
+The character sheet is the full dataset that describes a character. It displays their creature types, species, applied templates, and a full description of all of their abilities.
