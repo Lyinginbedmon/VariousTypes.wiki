@@ -6,6 +6,8 @@ Types come in two forms: Super and Sub types. The distinction is mainly in their
 
 As a rule of thumb, creatures can have only one supertype and up to three subtypes. This is not enforced by commands however, and most configurable elements are on the honour system to obey it.
 
+***
+
 # Supertypes
 
 ## Aberration
@@ -37,6 +39,8 @@ As a rule of thumb, creatures can have only one supertype and up to three subtyp
 ## Undead
 
 ## Vermin
+
+***
 
 # Subtypes
 
