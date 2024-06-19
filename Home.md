@@ -1,6 +1,6 @@
 Various Types is a multi-platform mod allowing for configurable gameplay changes for each player on a given server, allowing them to match roleplaying with mechanical changes.
 
-# Why not Origins?
+# Why not [Origins](https://modrinth.com/mod/origins)?
 
 Origins is a very good mod that is as popular as it is for good reason. I've no intention of trying to steal their spotlight, and this mod approaches the same gameplay intention in a markedly different way. The comparisons are however inevitable so I'll explain the distinctions here.
 
