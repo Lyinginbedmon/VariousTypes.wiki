@@ -12,7 +12,9 @@ As a rule of thumb, creatures can have only one supertype and up to three subtyp
 
 ## Aduain
 
-Aduain are strange and bizarre creatures, often possessed of physical features or properties that defy natural explanation.
+_Aduain are strange and bizarre creatures, often possessed of physical features or properties that defy natural explanation. No-one is entirely certain where they actually come from, though many are found in the depths, either in the lightless ocean or the deepest darkest caverns. Some unconfirmed reports also describe them living in abundance in the Farthest Realms, and the Fae in particular don't take kindly to them._
+
+Generally speaking, if it doesn't fall neatly into one of the other supertypes, it's probably an Aduain. Bonus points if it has tentacles.
 
 ## Animal
 
@@ -22,7 +24,9 @@ Though including many pest species, Arthropod primarily describes insectoid crea
 
 ## Construct
 
-Unlike Undead, Constructs are usually made from component materials that were never living to begin with and were made to be animate by magic or other processes. As a result, they are typically extremely durable, though they also often suffer from an inability to restore damage passively.
+_Unlike Undead, Constructs are usually made from component materials that were never living to begin with and were made to be animate by magic or other processes. As a result, they are typically extremely durable, though they also often suffer from an inability to restore damage passively. Humans are most familiar with Constructs via the golems that defend Muintir settlements._
+
+Constructs are typified by all kinds of golem, especially Iron Golems.
 
 ## Dragon
 
@@ -30,15 +34,27 @@ Unlike Undead, Constructs are usually made from component materials that were ne
 
 ## Fae
 
+_The Fae are mischievous creatures from the Emerald Fields, a forgotten dimension as ancient as it is unreachable by Human hands. Orkin legend tells that they first arrived in the Overworld when a mythic hero tore open a portal to the Fields with a magic spear. Though their pranks and jokes can give them the appearance of being untrustworthy or even malevolent, they consider themselves mentors and educators to the shorter-lived races._
+
+Fae are physically frail compared to Humans, but usually more than make up for it with abilities from their species. They are however also frequently vulnerable to iron weapons.
+
 ## Human
 
-Humans should generally be the most familiar type of creature to players, as it describes everything that is roughly human-size and bipedal.
+_Humans should generally be the most familiar type of creature to players, as it describes everything that is roughly player-size and bipedal. Humans exist in relative diversity, and a great many forms are distinguished only in minor details. This includes the Muintir, the Naimhde, and even the Orkin._
+
+Human is the simplest of supertypes, possessing no major benefits or deficiencies.
 
 ## Ooze
 
+_Oozes are primordial creatures that are so old even the Fae don't know when they first appeared in the world. They are simple creatures, quite literally, as they often appear to be a mass of acidic fluid contained only by a semi-porous membrane. Though this leaves them little room for higher thought, they should be approached with caution, as this lack of reasoning has done nothing to hinder their survival for millennia._
+
+A classic RPG enemy, Minecraft provides its own example with the slime.
+
 ## Othall
 
-Othall, literally meaning "from over there", describes creatures who usually originate from a dimension other than the Overworld.
+_Othall, literally meaning "from over there", describes creatures who usually originate from a dimension other than the Overworld. Though not many in number in the Overworld, owing to their distant homelands, they are often figures of legend, for good or ill._
+
+The most obvious example of an Othall is the Enderman, as they are presumed to originate in the End but appear in every dimension to some extent.
 
 ## Plant
 
