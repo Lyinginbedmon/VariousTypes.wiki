@@ -10,35 +10,39 @@ As a rule of thumb, creatures can have only one supertype and up to three subtyp
 
 # Supertypes
 
-## Aberration
+## Aduain
+
+Aduain are strange and bizarre creatures, often possessed of physical features or properties that defy natural explanation.
 
 ## Animal
 
+## Arthropod
+
+Though including many pest species, Arthropod primarily describes insectoid creatures of any scale.
+
 ## Construct
+
+Unlike Undead, Constructs are usually made from component materials that were never living to begin with and were made to be animate by magic or other processes. As a result, they are typically extremely durable, though they also often suffer from an inability to restore damage passively.
 
 ## Dragon
 
 ## Elemental
 
-## Fey
-
-## Giant
+## Fae
 
 ## Humanoid
 
-## Magical Beast
-
-## Monstrous Humanoid
-
 ## Ooze
 
-## Outsider
+## Othall
+
+Othall, literally meaning "from over there", describes creatures who usually originate from a dimension other than the Overworld.
 
 ## Plant
 
 ## Undead
 
-## Vermin
+Undead are the shambling reanimated forms of once-living creatures. They have much in common with Constructs, but are usually of less study construction and are usually vulnerable to Smite.
 
 ***
 
@@ -46,35 +50,27 @@ As a rule of thumb, creatures can have only one supertype and up to three subtyp
 
 ## Air
 
-## Angel
+## Altered
+
+Augmented creatures are usually the result of a template being applied after character creation, and is a largely-cosmetic signifier that the creature has been altered.
 
 ## Aquatic
 
 Aquatic creatures always have the Swim ability and can breathe underwater. However, by default they cannot also breathe air.
 
-## Augmented
-
-Augmented creatures are usually the result of a template being applied after character creation, and is a largely-cosmetic signifier that the creature has been altered.
-
-## Cold
-
 ## Earth
 
-## Extraplanar
+## Othakin
 
-Unlike most subtypes, Extraplanar is automatically applied to any creature outside of the dimension they originally spawned in. It can nonetheless be applied on a permanent basis.
+Unlike most subtypes, Othakin is automatically applied to any creature outside of the dimension they originally spawned in. It can nonetheless be applied on a permanent basis using commands or other effects, and has no inherent mechanical effect.
 
 ## Fire
 
-## Incorporeal
-
 ## Native
 
-Native is usually only applied to Outsiders, describing them as originating from the Overworld despite the otherwise-otherworldly nature of their origins.
+Native is usually only applied to Othall, describing them as originating from the dimension they are presently standing in. Like Othakin it is usually applied automatically but can also be a permanent addition to a creature's types.
 
-## Reptilian
-
-## Shapechanger
+## Spectral
 
 ## Water
 
