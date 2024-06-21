@@ -30,7 +30,9 @@ Unlike Undead, Constructs are usually made from component materials that were ne
 
 ## Fae
 
-## Humanoid
+## Human
+
+Humans should generally be the most familiar type of creature to players, as it describes everything that is roughly human-size and bipedal.
 
 ## Ooze
 
