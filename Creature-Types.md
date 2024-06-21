@@ -60,6 +60,10 @@ Altered creatures are usually the result of a template being applied after chara
 
 Aquatic creatures always have the Swim ability and can breathe underwater. However, by default they cannot also breathe air.
 
+## Dummy
+
+This subtype is distinct in that it can be given a custom ID and display name, and is therefore used as a kind of flavour tag that is still detectable using commands. Examples of its usage include Goblinoid, Reptilian, Verdine, Muintir, Naimhde, and Orkin, all of which are simply distinctions between different groups of humanoids.
+
 ## Earth
 
 ## Othakin
