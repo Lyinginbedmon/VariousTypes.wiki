@@ -52,7 +52,7 @@ Undead are the shambling reanimated forms of once-living creatures. They have mu
 
 ## Altered
 
-Augmented creatures are usually the result of a template being applied after character creation, and is a largely-cosmetic signifier that the creature has been altered.
+Altered creatures are usually the result of a template being applied after character creation, and is a largely-cosmetic signifier that the creature has been changed in some way.
 
 ## Aquatic
 
