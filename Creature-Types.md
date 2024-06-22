@@ -40,7 +40,7 @@ Fae are physically frail compared to Humans, but usually more than make up for i
 
 ## Human
 
-_Humans should generally be the most familiar type of creature to players, as it describes everything that is roughly player-size and bipedal. Humans exist in relative diversity, and a great many forms are distinguished only in minor details. This includes the Muintir, the Naimhde, and even the Orkin._
+_Humans should generally be the most familiar type of creature to Linn, as it describes everything that is roughly Linn-size and bipedal. Humans exist in relative diversity, and a great many forms are distinguished only in minor details. This includes the Muintir, the Naimhde, and even the Orkin._
 
 Human is the simplest of supertypes, possessing no major benefits or deficiencies.
 
@@ -78,7 +78,7 @@ Aquatic creatures always have the Swim ability and can breathe underwater. Howev
 
 ## Dummy
 
-This subtype is distinct in that it can be given a custom ID and display name, and is therefore used as a kind of flavour tag that is still detectable using commands. Examples of its usage include Goblinoid, Reptilian, Verdine, Muintir, Naimhde, and Orkin, all of which are simply distinctions between different groups of humanoids.
+This subtype is distinct in that it can be given a custom ID and display name, and is therefore used as a kind of flavour tag that is still detectable using commands. Examples of its usage include Goblinoid, Reptilian, Verdine, Muintir, Naimhde, and Orkin, all of which are simply distinctions between different groups of humanoids. The dummy subtype Linn is used to denote players, and its name literally translates as "Us".
 
 ## Earth
 
