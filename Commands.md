@@ -24,7 +24,7 @@ Clears the target entity's custom home dimension. If a dimension is specified, t
 
 Changes the target entity's species to the given species.
 
-> /vartypes @p remove species [optional: ID name/all]
+> /vartypes @p remove species [optional: ID name]
 
 If the target entity has a species, it will be removed. If an ID name was specified, this will only occur IF the target entity was that species. The ID name does not need to refer to a species that actually exists in the datapack.
 
@@ -32,7 +32,7 @@ If the target entity has a species, it will be removed. If an ID name was specif
 
 Applies the given template to the target entity. If force is not set to true the template must be valid to applied to the target or the command will fail.
 
-> /vartypes @p remove template [optional: ID name/all]
+> /vartypes @p remove template [optional: ID name or all]
 
 Removes the given template from the target entity, if it has been applied to it. If 'all' was specified instead, removes every template from the target. The ID name does not need to refer to a template that actually exists in the datapack.
 
