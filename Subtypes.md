@@ -26,7 +26,7 @@ Examples:
 
 ## Othakin
 
-Unlike most subtypes, Othakin is automatically applied to any creature outside of the dimension they originally spawned in. It can nonetheless be applied on a permanent basis using commands or other effects, and has no inherent mechanical effect.
+Unlike most subtypes, Othakin is automatically applied to any creature outside of their home dimension. It can nonetheless be applied on a permanent basis using commands or other effects, and has no inherent mechanical effect.
 
 ## Fire
 
