@@ -39,7 +39,7 @@ Fae are physically frail compared to Humans, but usually more than make up for i
 
 _Humans should generally be the most familiar type of creature to Linn, as it describes everything that is roughly Linn-size and bipedal. Humans exist in relative diversity, and a great many forms are distinguished only in minor details. This includes the Muintir, the Naimhde, and even the Orkin._
 
-Human is the simplest of supertypes, possessing no major benefits or deficiencies.
+Human is the simplest of supertypes, possessing no major benefits or deficiencies. In the event that a creature has no supertypes, such as because they haven't chosen a species or their character sheet was reset, they are treated as being Human.
 * Eats, sleeps, breathes, and regenerates health passively
 
 ## Ooze
