@@ -2,6 +2,7 @@ The majority of content in this mod is accessible and modifiable via the **/vart
 
 # Examples
 
+## Information
 > /vartypes list [species/templates]
 
 Returns a list of all available species or templates in the current datapack. Each listed item includes a tooltip showing its display name, any description, as well as its ID name. This is useful for interrogating datapacks during development.
@@ -10,6 +11,7 @@ Returns a list of all available species or templates in the current datapack. Ea
 
 Returns either the target entity's current species or a list of templates currently applied to it.
 
+## Modification
 > /vartypes @p apply species [species ID name]
 
 Changes the target entity's species to the given species.
@@ -26,6 +28,7 @@ Applies the given template to the target entity. If force is not set to true the
 
 Removes the given template from the target entity, if it has been applied to it. If 'all' was specified instead, removes every template from the target. The ID name does not need to refer to a template that actually exists in the datapack.
 
+## Utility
 > /vartypes @p reset
 
 Reverts all changes to the target entity's character sheet, including the loss of all species and template settings.
