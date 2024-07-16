@@ -1,6 +1,6 @@
 The majority of content in this mod is accessible and modifiable via the **/vartypes** command.
 
-# Examples
+# Usage
 
 ## Information
 > /vartypes list [home/species/templates]
