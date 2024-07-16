@@ -31,7 +31,7 @@ Removes the given template from the target entity, if it has been applied to it.
 ## Utility
 > /vartypes @p reset
 
-Reverts all changes to the target entity's character sheet, including the loss of all species and template settings.
+Reverts all changes to the target entity's character sheet, including the loss of all species and template settings. Under most circumstances, this leaves them as Human with no abilities.
 
 > /vartypes @p randomize [optional: power]
 
