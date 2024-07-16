@@ -3,15 +3,23 @@ The majority of content in this mod is accessible and modifiable via the **/vart
 # Examples
 
 ## Information
-> /vartypes list [species/templates]
+> /vartypes list [home/species/templates]
 
-Returns a list of all available species or templates in the current datapack. Each listed item includes a tooltip showing its display name, any description, as well as its ID name. This is useful for interrogating datapacks during development.
+Returns a list of all available dimensions, species, or templates in the current datapack. Each listed species or template includes a tooltip showing its display name, any description, as well as its ID name. This is useful for interrogating datapacks during development.
 
 > /vartypes @p get [home/species/templates]
 
 Returns either the target entity's current species, a list of templates currently applied to it, or the ID of its home dimension.
 
 ## Modification
+> /vartypes @p apply home [dimension ID name]
+
+Changes the target entity's custom home dimension, overruling any home dimension from species and/or applied templates.
+
+> /vartypes @p remove home [optional: dimension ID name]
+
+Clears the target entity's custom home dimension. If a dimension is specified, this only occurs if the target actually has a matching custom home dimension.
+
 > /vartypes @p apply species [species ID name]
 
 Changes the target entity's species to the given species.
@@ -35,4 +43,4 @@ Reverts all changes to the target entity's character sheet, including the loss o
 
 > /vartypes @p randomize [optional: power]
 
-Sets the target's character sheet to a random combination of available species and valid templates within the power level provided. If no power level is provided, the command uses the server config setting by default.
+Resets the target's character sheet and applies a random combination of available species and valid templates within the power level specified. If no power level is provided, the command uses the server config setting by default.
