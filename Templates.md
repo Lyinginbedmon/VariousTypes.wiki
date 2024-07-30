@@ -5,7 +5,7 @@ These modifications frequently include changes to the character's [creature type
 Templates can be selected during character creation, depending on server config. Characters may only receive each template once and under most circumstances can only lose a template via commands.
 
 # Preconditions
-Virtually all templates have preconditions, which define whether a given character can receive them. The most common precondition is specific creature types, such as only Human creatures being able to receive a Vampire template, or its absence, such as a Skeleton template not being applicable to Oozes.
+Virtually all templates have preconditions (also called conditions or requirements), which define whether a given character can receive them. The most common precondition is specific creature types, such as only Human creatures being able to receive a Vampire template, or its absence, such as a Skeleton template not being applicable to Oozes.
 
 Preconditions are only checked during character creation or survival gameplay, they can be bypassed entirely using commands. Since their checking is handled by the character creator in survival gameplay and then presumed irrelevant after their application, preconditions are generally not visible to the player, as the creator simply only displays valid template options. However, a creative player is able to directly observe the preconditions whilst in the editor.
 
