@@ -10,7 +10,9 @@ If a creature has an ability from one source that is also provided by a later so
 
 # Structure
 
-Character sheets consist of a set of Elements and Modules. Elements describe discrete values of the entity, such as their available abilities, their creature types, and their home dimension. Modules are the things that affect one or more of those values, such a templates, a custom home dimension, or a set of custom abilities. Both objects are calculated in the exact sequence during character sheet rebuilding, to ensure predictable end products. Both are registry objects and can therefore be greatly expanded by other mods beyond what is natively provided with the mod, but described below are only the base examples.
+Character sheets consist of a set of Elements and Modules. Elements describe discrete values of the entity, such as their available abilities, their creature types, and their home dimension. Modules are the things that affect one or more of those values, such a templates, a custom home dimension, or a set of custom abilities. During character sheet rebuilding, elements are calculated in an exacting sequence, so that one element whose contents might affect another (such as types to abilities) is always calculated before it.
+
+Both are registry objects and can therefore be greatly expanded by other mods beyond what is natively provided with the mod, but described below are the base examples.
 
 ## Elements
 * Home dimension, indicating where the entity is ostensibly from and which affects whether they have the Native or Othakin type
