@@ -15,10 +15,10 @@ Each instance of an ability has an NBT compound that stores information for its 
 # Available abilities
 Note that as this mod is still very much in alpha, abilities may exist ingame that are not listed here. The abilities listed here are however the ones that have been fully implemented.
 ## Passive abilities
-### Breathe in [fluid]
-If the player can breathe, adds the assigned fluid to their list of breathable fluids. Usually only applied by creature types and not displayed in lists, as its effect is aggregated in the breathing action display instead.
 ### Amphibious
 If the ability to breathe air was denied by any other ability, re-enables it. This is primarily used to allow otherwise water-breathing players to breathe on dry land.
+### Breathe in [fluid]
+If the player can breathe, adds the assigned fluid to their list of breathable fluids. Usually only applied by creature types and not displayed in lists, as its effect is aggregated in the breathing action display instead.
 ### Deep Breath
 Doubles the capacity of the player's air meter. Note that this does not change how many bubbles are displayed, so it may be difficult to notice in isolation, but the bubbles do take twice as long to recede compared to those without this ability.
 ### Invisibility
