@@ -46,7 +46,7 @@ Removes the given custom type from the target entity, or all custom types if 'al
 
 > /vartypes @p apply custom_abilities [ability ID name] [optional: ability NBT]
 
-Adds the given custom ability to the target entity, with NBT data if specified. The NBT can contain one or both of the Display, or Memory sub-compounds as well as an optional Cooldown integer.
+Adds the given custom ability to the target entity, with NBT data if specified. The NBT can contain one or both of the Display, or Memory sub-compounds as well as an optional Cooldown integer (measured in ticks, of which there are 20 per second).
 
 For instance: specifying ability ID vartypes:night_vision with an NBT compound of {Memory:{IsActive:1b}} will provide the Night Vision ability already turned on, instead of its default of turned off. The NBT compound can also contain a Display compound to modify the ability's display information, including its name (Title) and tooltip (Description) text.
 
