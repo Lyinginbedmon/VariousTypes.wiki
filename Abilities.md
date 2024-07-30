@@ -21,6 +21,8 @@ If the ability to breathe air was denied by any other ability, re-enables it. Th
 If the player can breathe, adds the assigned fluid to their list of breathable fluids. Usually only applied by creature types and not displayed in lists, as its effect is aggregated in the breathing action display instead.
 ### Deep Breath
 Doubles the capacity of the player's air meter. Note that this does not change how many bubbles are displayed, so it may be difficult to notice in isolation, but the bubbles do take twice as long to recede compared to those without this ability.
+### Dummy
+This ability does nothing, but can be given a custom map name (in their memory as the MapName string value) as well as custom display information as normal. It is therefore very similar to the dummy subtype and is intended to be used for much the same purpose, namely flavour and decoration.
 ### Invisibility
 Causes the player to be invisible, as the status effect, at all times. Does not actually apply the status effect, so it does not register with the status effect list in the inventory screen. This only spoofs having the status effect, it does not cause armour or held items to also be invisible.
 ### Mending
@@ -32,6 +34,7 @@ If the player can breathe, denies breathing in the assigned fluid. Usually only 
 ### Sunburn
 Causes the player to burst into flame whenever they are exposed to direct sunlight, identically to zombies and skeletons.
 ## Toggled abilities
+All toggled abilities have the IsActive boolean value in their memory which determines if they are currently turned on or off. By default, they are turned off.
 ### Climb
 When active, this ability allows the player to treat any solid vertical surface as though it had a ladder on it, enabling them to easily scale almost any wall. It also enables them to stay in place in such conditions by sneaking, as normal for ladders.
 ### Night Vision
