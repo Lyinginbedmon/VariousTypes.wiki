@@ -46,7 +46,7 @@ Removes the given custom type from the target entity, or all custom types if 'al
 
 > /vartypes @p apply custom_abilities [ability ID name] [optional: ability NBT]
 
-Adds the given custom ability to the target entity, with NBT data if specified. For instance: specifying ability ID vartypes:night_vision with NBT data of {IsActive:1b} will provide the Night Vision ability already turned on, instead of its default of turned off.
+Adds the given custom ability to the target entity, with NBT data if specified. For instance: specifying ability ID vartypes:night_vision with an NBT compound of {Memory:{IsActive:1b}} will provide the Night Vision ability already turned on, instead of its default of turned off. The NBT compound can also contain a Display compound to modify the ability's display information, including its name (Title) and tooltip (Description) text.
 
 > /vartypes @p remove custom_abilities [ability map name or all]
 
