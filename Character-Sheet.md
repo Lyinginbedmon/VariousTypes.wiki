@@ -7,3 +7,21 @@ A character's creature types and abilities are determined as the aggregate of th
 * Lastly, any custom creature types or abilities set by commands overrule all preceding factors (which is to say, if a command sets you to be a Fey, you are always a Fey regardless of your other properties).
 
 If a creature has an ability from one source that is also provided by a later source, only the later source is kept, excepting if both abilities have distinct map names. For example, two instances of Fire Resistance do not stack and only the latest one is used, but both an instance of Fire Resistance and Magic Resistance are retained because they have different map names despite being the same root ability (damage resistance).
+
+# Structure
+
+Character sheets consist of a set of Elements and Modules. Elements describe discrete values of the entity, such as their available abilities, their creature types, and their home dimension. Modules are the things that affect one or more of those values, such a templates, a custom home dimension, or a set of custom abilities. Both are registry objects and can therefore be greatly expanded by other mods beyond what is natively provided with the mod, but described below are only the base examples.
+
+## Elements
+* Home dimension, indicating where the entity is ostensibly from and which affects whether they have the Native or Othakin type
+* [Types](https://github.com/Lyinginbedmon/VariousTypes/wiki/Creature-Types), which affect their abilities to some extent as well as what actions are available to them
+* Abilities, the special mechanical properties that they possess
+* Actionables, a subset of their abilities that consists entirely of activatable abilities like teleportation or seeing in the dark. These can be accessed via the ability menu or triggered via a favourited ability keybinding
+* Actions, basic foundational properties like whether the entity can breathe, eat, sleep, or recover health naturally
+
+## Modules
+* [Species](https://github.com/Lyinginbedmon/VariousTypes/wiki/Species), a singular datapack object chosen during character creation
+* [Templates](https://github.com/Lyinginbedmon/VariousTypes/wiki/Templates), some quantity of datapack objects with specific preconditions and effects, most often chosen during character creation
+* Custom Types, which are applied via commands and overrule whatever creature types the entity would otherwise have
+* Custom Abilities, which are applied via commands
+* Custom Home dimension, which is applied via commands and overrules whatever else the entity's home dimension would be
