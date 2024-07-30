@@ -23,7 +23,7 @@ Both are registry objects and can therefore be greatly expanded by other mods be
 * * An entity that does not eat cannot take starvation damage, but still needs food to continue sprinting.
 * * An entity that does not sleep cannot use a bed to skip the night, but does not cause phantoms to spawn and is implicitly considered to be sleeping when determining server sleep gamerules.
 * * An entity that does not regenerate health naturally must instead find sources of Instant Health, Regeneration, and the like to recover health.
-* * Lastly, an entity that does not breathe cannot drown (but can suffocate as normal if stuck inside solid blocks), whereas an entity that does breathe can only do so in specific fluids ("air" is treated as a fluid for this purpose).
+* * Lastly, an entity that does not breathe cannot drown (but can suffocate as normal if stuck inside solid blocks), whereas an entity that does breathe can only do so in specific fluids ("air" is treated as a fluid for this purpose). For convenience, Water Breathing allows a breathing creature to breathe in any fluid, making Turtle Shells precious commodities.
 
 ## Modules
 * [Species](https://github.com/Lyinginbedmon/VariousTypes/wiki/Species), a singular datapack object chosen during character creation
