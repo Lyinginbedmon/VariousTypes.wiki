@@ -8,4 +8,4 @@ Origins' primary shortcoming is its single-layer approach to character creation.
 
 Various Types (originally a feature of earlier project [Various Oddities](https://modrinth.com/mod/various-oddities)) attempts to address these shortcomings by first establishing a common baseline through hard-coded creature types, and then by providing multiple layers of gameplay alteration in the form of species and templates. This allows players more options for how to change up their playthrough whilst keeping the number of configured files to do so low and ensuring that certain aspects are stable enough that they don't need to relearn every time a different datapack is used. Through acquiring templates, they can even change their gameplay mid-playthrough!
 
-Or to provide a pithy antagonistic and vaguely bullish quote: This isn't Origins, it's the mod that Origins has never lived up to.
+Or to provide a pithy antagonistic and vaguely bullish quote that someone can take entirely out of context: This isn't Origins, it's the potential that Origins has never lived up to.
