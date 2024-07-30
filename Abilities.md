@@ -7,7 +7,7 @@ Every ability is contained within one of three categories: Offense, Defense, or 
 ## Type
 Abilities can be either passive, activated, or toggled. Passive abilities represent the greatest majority of all abilities and are active at all times without any involvement from the owner, whereas activated or toggled abilities must be triggered via the ability menu or favourite ability slots. Activated abilities usually provide an instantaneous effect, such as a status effect, whereas toggled abilities are turned on or off when triggered for longer-lasting functionality.
 ## ID name
-Abilities are registered in the code with a specific unique registry ID name, which identifies what ability they are when stored in JSON or NBT data regardless their map name or the contents of their memory.
+Abilities are registered in the code with a specific unique registry ID name, which identifies what ability they are when stored in JSON or NBT data regardless their map name or the contents of their memory. In most contexts, entire abilities can be specified solely by their ID name, without having to specify any other information, though this leaves them only with their stock values.
 ## Map name
 In order to prevent duplicates of the same ability (such as two copies of Mending in the same character sheet), all abilities in a given entity are stored in a map (essentially a bunch of labelled drawers wherein each label is unique and each drawer holds only one instance of an ability) according to their map name. For most abilities, their map name is identical to their ID name, but for some abilities this name can be changed based on the contents of their memory.
 ## Memory
