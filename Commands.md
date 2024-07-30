@@ -48,7 +48,7 @@ Removes the given custom type from the target entity, or all custom types if 'al
 
 Adds the given custom ability to the target entity, with NBT data if specified. The NBT can contain one or both of the Display, or Memory sub-compounds as well as an optional Cooldown integer (measured in ticks, of which there are 20 per second).
 
-For instance: specifying ability ID vartypes:night_vision with an NBT value of {Display:{Title:{text:"Darksight"}, Memory:{IsActive:1b}, Cooldown:60}} will provide an instance of the Night Vision ability named "Darksight", turned on, with a cooldown of 3 seconds between triggering.
+For instance: specifying ability ID vartypes:night_vision with an NBT value of {Display:{Title:{text:"Darksight"}}, Memory:{IsActive:1b}, Cooldown:60} will provide an instance of the Night Vision ability named "Darksight", turned on, with a cooldown of 3 seconds between triggering.
 
 > /vartypes @p remove custom_abilities [ability map name or all]
 
