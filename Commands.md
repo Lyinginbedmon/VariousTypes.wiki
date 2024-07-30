@@ -20,11 +20,11 @@ Returns the target's current home dimension, as well as whether it is a custom v
 Returns the target entity's current total power according to species and applied templates.
 
 ## Modification
-> /vartypes @p apply home [dimension ID name]
+> /vartypes @p apply custom_home [dimension ID name]
 
 Changes the target entity's custom home dimension, overruling any home dimension from species and/or applied templates.
 
-> /vartypes @p remove home [optional: dimension ID name]
+> /vartypes @p remove custom_home [optional: dimension ID name]
 
 Clears the target entity's custom home dimension. If a dimension is specified, this only occurs if the target actually has a matching custom home dimension.
 
@@ -40,11 +40,31 @@ If the target entity has a species, it will be removed. If an ID name was specif
 
 Applies the given template to the target entity. If force is not set to true the template must be valid to applied to the target or the command will fail.
 
-> /vartypes @p remove template [optional: ID name or all]
+> /vartypes @p remove template [ID name or all]
 
 Removes the given template from the target entity, if it has been applied to it. If 'all' was specified instead, removes every template from the target. The ID name does not need to refer to a template that actually exists in the datapack.
 
+> /vartypes @p apply custom_types [type ID name or dummy type NBT]
+
+Applies the given custom type to the target entity.
+
+> /vartypes @p remove custom_types [type ID name or all]
+
+Removes the given custom type from the target entity, or all custom types if 'all' was specified instead. Note that dummy types can be given unique IDs in their NBT data.
+
+> /vartypes @p apply custom_abilities [ability ID name] [optional: ability NBT]
+
+Adds the given custom ability to the target entity, with NBT data if specified. For instance: specifying ability ID vartypes:night_vision with NBT data of {IsActive:1b} will provide the Night Vision ability already turned on, instead of its default of turned off.
+
+> /vartypes @p remove custom_abilities [ability map name or all]
+
+Removes any custom ability with the given map name, or all custom abilities if all was specified instead. Note that most abilities have the same map name as their ID name.
+
 ## Utility
+> /vartypes @p create
+
+Opens the character creation menu for the target player
+
 > /vartypes @p reset
 
 Reverts all changes to the target entity's character sheet, including the loss of all species and template settings. Under most circumstances, this leaves them as Human with no abilities.
