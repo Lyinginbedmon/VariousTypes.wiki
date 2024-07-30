@@ -7,17 +7,9 @@ The majority of content in this mod is accessible and modifiable via the **/vart
 
 Returns a list of all available dimensions, species, or templates in the current datapack. Each listed species or template includes a tooltip showing its display name, any description, as well as its ID name. This is useful for interrogating datapacks during development.
 
-> /vartypes @p get [species/templates]
+> /vartypes @p get [species/templates/custom_abilities/custom_types/custom_home/power/home]
 
-Returns the target entity's current species or a list of templates currently applied to it.
-
-> /vartypes @p get home
-
-Returns the target's current home dimension, as well as whether it is a custom value.
-
-> /vartypes @p get power
-
-Returns the target entity's current total power according to species and applied templates.
+Returns the target entity's currently-applied module information, home dimension, or total power from its species and templates.
 
 ## Modification
 > /vartypes @p apply custom_home [dimension ID name]
