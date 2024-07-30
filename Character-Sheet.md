@@ -18,7 +18,7 @@ Both are registry objects and can therefore be greatly expanded by other mods be
 * Home dimension, indicating where the entity is ostensibly from and which affects whether they have the Native or Othakin type
 * [Types](https://github.com/Lyinginbedmon/VariousTypes/wiki/Creature-Types), which affect their abilities to some extent as well as what actions are available to them
 * Abilities, the special mechanical properties that they possess
-* Actionables, a subset of their abilities that consists entirely of activatable abilities like teleportation or seeing in the dark. These can be accessed via the ability menu or triggered via a favourited ability keybinding
+* Actionables, a subset of their abilities that consists entirely of activatable abilities like teleportation or seeing in the dark. These can be accessed via the ability menu or triggered via a favourited ability keybinding. This element also handles ability-usage cooldowns.
 * Actions, basic foundational properties like whether the entity can breathe, eat, sleep, or recover health naturally
 
 ## Modules
