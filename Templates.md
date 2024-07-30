@@ -17,3 +17,33 @@ Add/Remove creature type(s)
 Add/Remove abilities
 
 Remove all abilities of a given type or source
+
+# Defaults
+
+## Aquatic
+* Power 1
+* Must be a living creature without the Aquatic subtype
+* Applies the [Aquatic](https://github.com/Lyinginbedmon/VariousTypes/wiki/Subtypes#aquatic) subtype
+
+## Gravekin
+* Power 0
+* Must be a living creature without either the Ooze or Aduain supertype
+* Replaces all supertypes with [Undead](https://github.com/Lyinginbedmon/VariousTypes/wiki/Supertypes#undead)
+* Applies the Mending ability, enabling them to regenerate health normally
+
+## Insectile
+* Power 2
+* Must be a living creature with the Human supertype
+* Replaces all supertypes with [Aduain](https://github.com/Lyinginbedmon/VariousTypes/wiki/Supertypes#aduain)
+* Applies the Climb, Sculksight, and Natural Armour abilities
+
+## Reptilian
+* Power 2
+* Must be a living creature with the Human supertype and not the Reptilian subtype
+* Applies the Reptilian subtype
+* Applies the Night Vision, Natural Armour, and Deep Breath abilities
+
+## Winged
+* Power 2
+* Must have one or more of the Animal, Human, or Arthropod supertypes
+* Applies the Fly ability
