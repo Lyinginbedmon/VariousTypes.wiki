@@ -1,4 +1,4 @@
-> See also: Toggled Abilities
+> See also: [Toggled Abilities](https://github.com/Lyinginbedmon/VariousTypes/wiki/Toggled-Abilities)
 
 Activated abilities produce effects when triggered, either via the ability menu or through the use of a favourited ability keybinding. They typically only produce effects when triggered, but some effects may be long-lasting. All activated abilities have a cooldown that determines how frequently they can be activated, which can also be customised per-instance.
 ### Run Command
