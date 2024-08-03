@@ -17,8 +17,8 @@ Both are registry objects and can therefore be greatly expanded by other mods be
 ## Elements
 * Home dimension, indicating where the entity is ostensibly from and which affects whether they have the Native or Othakin type
 * [Types](https://github.com/Lyinginbedmon/VariousTypes/wiki/Creature-Types), which affect their abilities to some extent as well as what actions are available to them
-* Abilities, the special mechanical properties that they possess
-* Actionables, a subset of their abilities that consists entirely of activatable abilities like teleportation or seeing in the dark. These can be accessed via the ability menu or triggered via a favourited ability keybinding. This element also handles ability-usage cooldowns.
+* [Abilities](https://github.com/Lyinginbedmon/VariousTypes/wiki/Abilities), the special mechanical properties that they possess
+* [Actionables](https://github.com/Lyinginbedmon/VariousTypes/wiki/Activated-Abilities), a subset of their abilities that consists entirely of activatable abilities like teleportation or seeing in the dark. These can be accessed via the ability menu or triggered via a favourited ability keybinding. This element also handles ability-usage cooldowns.
 * Actions, basic foundational properties like whether the entity can breathe, eat, sleep, or recover health naturally
 * * An entity that does not eat cannot take starvation damage, but still needs food to continue sprinting.
 * * An entity that does not sleep cannot use a bed to skip the night, but does not cause phantoms to spawn and is implicitly considered to be sleeping when determining server sleep gamerules.
