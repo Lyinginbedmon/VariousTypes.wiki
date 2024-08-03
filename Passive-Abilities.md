@@ -1,3 +1,5 @@
+Passive abilities are always active and cannot be interacted with by the player. They represent the majority of abilities and are listed on the character sheet screen, but not the ability menu.
+
 ### Amphibious
 If the ability to breathe air was denied by any other ability, re-enables it. This is primarily used to allow otherwise water-breathing players to breathe on dry land.
 ### Breathe in [fluid]
