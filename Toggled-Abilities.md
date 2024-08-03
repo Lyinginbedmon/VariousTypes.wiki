@@ -1,4 +1,4 @@
-These abilities are turned on or off when activated. As a consequence, all share the IsActive boolean value in their memory.
+Toggled abilities are a subset of [activated abilities](https://github.com/Lyinginbedmon/VariousTypes/wiki/Activated-Abilities) that are turned on or off when activated, providing long-lasting effects. As a consequence, all share the IsActive boolean value in their memory.
 ### Climb
 When active, this ability allows the player to treat any solid vertical surface as though it had a ladder on it, enabling them to easily scale almost any wall. It also enables them to stay in place in such conditions by sneaking, as normal for ladders.
 ### Night Vision
