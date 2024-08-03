@@ -14,6 +14,6 @@ In order to prevent duplicates of the same ability (such as two copies of Mendin
 Each instance of an ability has an NBT compound that stores information for its function long-term. This is usually only relevant for non-passive abilities, which use it to store whether they are active and other operating variables, but is also used by some abilities to control their map name and function (such as damage resistance abilities).
 # Available abilities
 Note that as this mod is still very much in alpha, abilities may exist ingame that are not listed here. The abilities listed here are however the ones that have been fully implemented.
-## [Passive abilities](https://github.com/Lyinginbedmon/VariousTypes/wiki/Passive-Abilities)
-## [Toggled abilities](https://github.com/Lyinginbedmon/VariousTypes/wiki/Toggled-Abilities)
-## [Activated abilities](https://github.com/Lyinginbedmon/VariousTypes/wiki/Activated-Abilities)
+* ## [Passive abilities](https://github.com/Lyinginbedmon/VariousTypes/wiki/Passive-Abilities)
+* ## [Toggled abilities](https://github.com/Lyinginbedmon/VariousTypes/wiki/Toggled-Abilities)
+* ## [Activated abilities](https://github.com/Lyinginbedmon/VariousTypes/wiki/Activated-Abilities)
