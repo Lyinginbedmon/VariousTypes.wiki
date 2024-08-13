@@ -12,6 +12,10 @@ Returns a list of all available dimensions, species, or templates in the current
 Returns the target entity's currently-applied module information, home dimension, or total power from its species and templates.
 
 ## Modification
+> /vartypes @p apply nonlethal [amount]
+
+Adds the given amount of [nonlethal damage](https://github.com/Lyinginbedmon/VariousTypes/wiki/Nonlethal-Damage) to the target, potentially afflicting them with fatigue.
+
 > /vartypes @p apply custom_home [dimension ID name]
 
 Changes the target entity's custom home dimension, overruling any home dimension from species and/or applied templates.
