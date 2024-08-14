@@ -8,6 +8,10 @@ If the player can breathe, adds the assigned fluid to their list of breathable f
 Doubles the capacity of the player's air meter. Note that this does not change how many bubbles are displayed, so it may be difficult to notice in isolation, but the bubbles do take twice as long to recede compared to those without this ability.
 ### Dummy
 This ability does nothing, but can be given a custom map name (in their memory as the MapName string value) as well as custom display information as normal. It is therefore very similar to the dummy subtype and is intended to be used for much the same purpose, namely flavour and decoration.
+### Fly
+Players with this ability do not need an Elytra to glide as long as they have at least 6 points of hunger (3 drumsticks). Additionally, whilst flying they can hold the forward movement key to propel themselves at the cost of hunger.
+### Intangible
+This ability renders the player able to pass through almost any block, without taking suffocation damage whilst inside of one, as well as descending through blocks if they sneak. Additionally, instead of their vision being completely obscured whilst inside a wall, they instead see through the world to a limited short distance as though they had the Blindness status effect. Players with this ability cannot pass through any block with the `#minecraft:wither_immune` tag or the `#vartypes:unphaseable` tag.
 ### Invisibility
 Causes the player to be invisible, as the status effect, at all times. Does not actually apply the status effect, so it does not register with the status effect list in the inventory screen. This only spoofs having the status effect, it does not cause armour or held items to also be invisible.
 ### Mending
@@ -15,8 +19,10 @@ Similar to Amphibious, provides the player with the ability to regenerate health
 ### Mindless
 Experience orbs are not attracted to nor can they be picked up by Mindless players. Mindless players also cannot open any menu with the `#vartypes:crafting_menu` tag. This essentially prevents such a player from conducting any form of crafting or enchanting by themselves, necessitating either outside assistance or substantial exploration for loot. Of note is that despite these limitations, they are still able to trade with piglins and villagers as normal, as the former does not use a menu and the latter is not included in the tag by default.
 ### Mithraditic
-Prevents the player from being affected by any status effect with the vartypes:poison status effect tag, which by default includes Poison and Nausea (which also eliminates portal swirl when using a Nether Portal). Named after Mithridates IV Eupator of Pontus (135-63 BC), who is famously said to have accrued immunity to all poisons by ingesting small doses of them over long periods of time.
+Prevents the player from being affected by any status effect with the `#vartypes:poison` status effect tag, which by default includes Poison and Nausea (which also eliminates portal swirl when using a Nether Portal). Named after Mithridates IV Eupator of Pontus (135-63 BC), who is famously said to have accrued immunity to all poisons by ingesting small doses of them over long periods of time. Whilst it only affects status effects with the native poison tag by default, it can be configured with NBT to affect one or more other status effect tags.
 ### Suffocate in [fluid]
 If the player can breathe, denies breathing in the assigned fluid. Usually only applied by creature types and not displayed in lists, as its effect is aggregated in the breathing action display instead.
 ### Sunburn
 Causes the player to burst into flame whenever they are exposed to direct sunlight, identically to zombies and skeletons.
+### Waterstrider
+This ability allows the player to treat the top-most fluid source block as solid for the purpose of collision (whilst they are not sneaking or swimming), allowing them to walk over it without impediment. By default this affects any fluid with the `#minecraft:water` tag but can be made to apply to one or more other fluid tags by reconfiguring its NBT data. As a reminder: any block that does not contain a fluid of any kind is treated as containing `#vartypes:air`, potentially allowing this ability to enable a player to walk on the top of the world.
