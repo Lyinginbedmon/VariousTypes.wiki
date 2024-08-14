@@ -10,6 +10,12 @@ Doubles the capacity of the player's air meter. Note that this does not change h
 This ability does nothing, but can be given a custom map name (in their memory as the MapName string value) as well as custom display information as normal. It is therefore very similar to the dummy subtype and is intended to be used for much the same purpose, namely flavour and decoration.
 ### Fly
 Players with this ability do not need an Elytra to glide as long as they have at least 6 points of hunger (3 drumsticks). Additionally, whilst flying they can hold the forward movement key to propel themselves at the cost of hunger.
+### Goldheart
+Piglins treat any player with this ability as though they were constantly wearing full gold armour, regardless of their actual equipment.
+### Health Bonus/Penalty
+This ability affects the player's maximum health, increasing or decreasing it accordingly. By default, it provides +3 max health (1-1/2 hearts)
+### Indomitable
+Players with this ability have a solid hitbox and cannot be nudged around by others trying to move through them (they are still subject to knockback from attacks). This also applies to any entities that stand on top of the player, making them somewhat similar to walking shulkers.
 ### Intangible
 This ability renders the player able to pass through almost any block, without taking suffocation damage whilst inside of one, as well as descending through blocks if they sneak. Additionally, instead of their vision being completely obscured whilst inside a wall, they instead see through the world to a limited short distance as though they had the Blindness status effect. Players with this ability cannot pass through any block with the `#minecraft:wither_immune` tag or the `#vartypes:unphaseable` tag.
 ### Invisibility
@@ -20,6 +26,10 @@ Similar to Amphibious, provides the player with the ability to regenerate health
 Experience orbs are not attracted to nor can they be picked up by Mindless players. Mindless players also cannot open any menu with the `#vartypes:crafting_menu` tag. This essentially prevents such a player from conducting any form of crafting or enchanting by themselves, necessitating either outside assistance or substantial exploration for loot. Of note is that despite these limitations, they are still able to trade with piglins and villagers as normal, as the former does not use a menu and the latter is not included in the tag by default.
 ### Mithraditic
 Prevents the player from being affected by any status effect with the `#vartypes:poison` status effect tag, which by default includes Poison and Nausea (which also eliminates portal swirl when using a Nether Portal). Named after Mithridates IV Eupator of Pontus (135-63 BC), who is famously said to have accrued immunity to all poisons by ingesting small doses of them over long periods of time. Whilst it only affects status effects with the native poison tag by default, it can be configured with NBT to affect one or more other status effect tags.
+### Natural Armour
+This ability grants the player a certain amount of armour in addition to that provided by their equipment state. By default, it provides +3 armour.
+### Pariah
+This ability causes certain types of entity to automatically be hostile to the player on sight. The exact type or types of entity affected are listed in its description.
 ### Suffocate in [fluid]
 If the player can breathe, denies breathing in the assigned fluid. Usually only applied by creature types and not displayed in lists, as its effect is aggregated in the breathing action display instead.
 ### Sunburn
