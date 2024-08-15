@@ -2,6 +2,8 @@
 
 Activated [abilities](https://github.com/Lyinginbedmon/VariousTypes/wiki/Abilities) produce effects when triggered, either via the ability menu or through the use of a favourited ability keybinding. They typically only produce effects when triggered, but some effects may be long-lasting. All activated abilities have a cooldown that determines how frequently they can be activated, which can also be customised per-instance. Players also have a general ability cooldown to reduce incidence of spamming which may otherwise result in unintended interactions, which is hard-coded at 1/2 second.
 
+### Berserk
+When activated, this ability becomes active for a period of 12 seconds. During that time, the player is given Strength II and Absorption IX, granting them +6 attack damage and 36 Absorption hearts (as normal for Absorption, these hearts are reduced first when taking damage and cannot be restored with healing). However, after 12 seconds, the player is afflicted with Weakness and Slowness for 15 seconds, and the ability then goes on cooldown for 5 minutes. The duration of the buff period and debuff period can be altered by changing the BuffTime and DebuffTime integers in its memory.
 ### Run Command
 When triggered, runs a command stored as a string in its memory (as the Command string). If one is not specified, instead plays the zombie curing sound effect. This ability is not intended to be used verbatim, but to be given bespoke commands and display information by datapack authors to create custom activated abilities. Identically to the Dummy ability, it can also be given a custom MapName to further facilitate this usage.
 ### Swim
