@@ -52,7 +52,7 @@ Air creatures always have the Fly ability.
 
 ## Earth
 
-Earth creatures always have the Burrow ability.
+Earth creatures always have the Burrow ability, able to move through dirt and most forms of solid rock with ease.
 
 ## Fire
 
