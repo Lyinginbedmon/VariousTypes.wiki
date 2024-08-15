@@ -1,5 +1,9 @@
-Toggled abilities are a subset of [activated abilities](https://github.com/Lyinginbedmon/VariousTypes/wiki/Activated-Abilities) that are turned on or off when activated, providing long-lasting effects. As a consequence, all share the IsActive boolean value in their memory.
+Toggled [abilities](https://github.com/Lyinginbedmon/VariousTypes/wiki/Abilities) are a subset of [activated abilities](https://github.com/Lyinginbedmon/VariousTypes/wiki/Activated-Abilities) that are turned on or off when activated, providing long-lasting effects. As a consequence, all share the IsActive boolean value in their memory.
+### Burrow
+Whilst active, this ability forces the player into a crawling pose (rendering them slower and 1 block high). In exchange, they are able to pass through any block with the `#minecraft:dirt` block tag as though it were air and without taking suffocation damage (not to be confused with drowning damage). Other tags can be included in the ability's memory, such as `#minecraft:base_stone_overworld` and `#minecraft:base_stone_nether` also being included when this ability is gained through the [Earth](https://github.com/Lyinginbedmon/VariousTypes/wiki/Subtypes#earth) subtype.
 ### Climb
 When active, this ability allows the player to treat any solid vertical surface as though it had a ladder on it, enabling them to easily scale almost any wall. It also enables them to stay in place in such conditions by sneaking, as normal for ladders.
+### Ghostly
+When active, Ghostly provides the player with the [Intangible](https://github.com/Lyinginbedmon/VariousTypes/wiki/Passive-Abilities#intangible) passive ability, allowing them to move through most forms of matter unimpeded.
 ### Night Vision
 When active, the player is treated as though they always have one minute of the Night Vision status effect. This effect is not actually applied and so does not register in the player's status effect display, but does appropriately affect client-side light rendering, enabling them to see clearly in the dark.
