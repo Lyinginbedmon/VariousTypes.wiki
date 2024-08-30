@@ -17,6 +17,7 @@ Crioch are natives to the End and have the ability to teleport to positions with
 ## Dragan
 Dragon (Othakin)
 
+
 ## Muckie
 Human (Reptilian)
 
@@ -24,3 +25,6 @@ Human (Reptilian)
 Human (Orkin)
 
 Orkin (more commonly known as piglins, though some of them consider this offensive) are native to the Nether but originally inhabited the Overworld. Popular misconception has it that they will zombify if they return to the sunlit open skies, but this is actually only true of a specific clan that disrespected an archfey centuries ago. Orkin are weakened by their life in the harsh Nether air but this belies the constitution and fortitude of a people that have spent generations persevering in a literal hellscape.
+
+## Verdine
+Human (Verdine)
