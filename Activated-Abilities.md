@@ -6,10 +6,14 @@ Activated [abilities](https://github.com/Lyinginbedmon/VariousTypes/wiki/Abiliti
 When activated, this ability creates a lingering status effect cloud of Poison at the user's feet. This ability does not confer the user with immunity to the Poison, but there is a brief window for them to escape.
 ### Berserk
 When activated, this ability becomes active for a period of 12 seconds. During that time, the player is given Strength II and Absorption IX, granting them +6 attack damage and 36 Absorption hearts (as normal for Absorption, these hearts are reduced first when taking damage and cannot be restored with healing). However, after 12 seconds, the player is afflicted with Weakness and Slowness for 15 seconds, and the ability then goes on cooldown for 5 minutes. The duration of the buff period and debuff period can be altered by changing the BuffTime and DebuffTime integers in its memory.
+### Fireball
+When triggered, this ability shoots either a Blaze or Ghast fireball (configurable).
 ### Fleeced
 This ability trades 3 hunger for 1 White Wool. It can be configured to offer different costs for different items, and is remappable.
 ### Quake
 This ability can only be activated whilst the user is actively falling. Once activated, it then produces a shockwave when they land proportional to their falling distance.
+### Ribshot
+When triggered, this ability fires an arrow in the direction you are looking, similar to the attack of a Skeleton.
 ### Run Command
 When triggered, runs a command stored as a string in its memory (as the Command string). If one is not specified, instead plays the zombie curing sound effect. This ability is not intended to be used verbatim, but to be given bespoke commands and display information by datapack authors to create custom activated abilities. Identically to the Dummy ability, it can also be given a custom MapName to further facilitate this usage.
 ### Swim
