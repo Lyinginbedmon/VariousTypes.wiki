@@ -17,9 +17,8 @@ Crioch are natives to the End and have the ability to teleport to positions with
 ## Dragan
 Dragon (Othakin)
 
-
-## Muckie
-Human (Reptilian)
+## Merrow
+Human (Aquatic)
 
 ## Orkin
 Human (Orkin)
