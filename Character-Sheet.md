@@ -20,10 +20,13 @@ Both are registry objects and can therefore be greatly expanded by other mods be
 * [Abilities](https://github.com/Lyinginbedmon/VariousTypes/wiki/Abilities), the special mechanical properties that they possess
 * [Actionables](https://github.com/Lyinginbedmon/VariousTypes/wiki/Activated-Abilities), a subset of their abilities that consists entirely of activatable abilities like teleportation or seeing in the dark. These can be accessed via the ability menu or triggered via a favourited ability keybinding. This element also handles ability-usage cooldowns.
 * [Actions](https://github.com/Lyinginbedmon/VariousTypes/wiki/Actions), basic foundational properties like whether the entity can breathe, eat, sleep, or recover health naturally
+* [Cosmetics](https://github.com/Lyinginbedmon/VariousTypes/wiki/Cosmetics), which affect the player's appearance
+* [Nonlethal damage](https://github.com/Lyinginbedmon/VariousTypes/wiki/Nonlethal-Damage), which progressively debilitates the player as it increases and dissipates over time
 
 ## Modules
 * [Species](https://github.com/Lyinginbedmon/VariousTypes/wiki/Species), a singular datapack object chosen during character creation
 * [Templates](https://github.com/Lyinginbedmon/VariousTypes/wiki/Templates), some quantity of datapack objects with specific preconditions and effects, most often chosen during character creation
 * Custom Types, which are applied via commands and overrule whatever creature types the entity would otherwise have
 * Custom Abilities, which are applied via commands
+* Custom Cosmetics, which are applied via commands and overrule all other sources of cosmetics
 * Custom Home dimension, which is applied via commands and overrules whatever else the entity's home dimension would be
