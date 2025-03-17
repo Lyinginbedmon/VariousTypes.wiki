@@ -14,3 +14,5 @@
 * [Default templates](https://github.com/Lyinginbedmon/VariousTypes/wiki/Templates#defaults)
 
 [Nonlethal Damage](https://github.com/Lyinginbedmon/VariousTypes/wiki/Nonlethal-Damage)
+
+[Cosmetics](https://github.com/Lyinginbedmon/VariousTypes/wiki/Cosmetics)
