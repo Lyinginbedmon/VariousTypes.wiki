@@ -29,8 +29,8 @@ Horns have a slot limit of three and are hidden whenever the player is wearing a
 * Devil Horns
 * Kirin Horns - A combination of both Stag Antlers and Ram Horns
 * Lightning Horns - Kirin Horns rendered with an animated energy effect
-* Ram Horns - Aka "dragon horns"
-* Saiga Horns
+* Ram Horns
+* Saiga Horns - Aka "dragon horns"
 * Stag Antlers
 * Unicorn Horn
 
