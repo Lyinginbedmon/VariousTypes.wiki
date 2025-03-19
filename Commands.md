@@ -46,7 +46,7 @@ Returns the current values of the player's character sheet in the given entry
 
 > /vartypes @p edit [species/templates/abilities etc.] [apply/remove] [...]
 
-Alters the information in the given section of the player's character sheet, effecting an immediate change where necessary.
+Alters the information in the given section of the player's character sheet, effecting an immediate change where necessary. For example, to give the player a Fly custom ability with light blue angel wings, the command would be `/vartypes @p edit custom_abilities apply vartypes:fly {Memory:{Style:"angel",Color:3109067}}`
 
 ## test
 
